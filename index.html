@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplicación del Clima</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>⛅ Clima y Pronóstico</h1>
+      </header>
+
+      <div class="search-section">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Ingresa el nombre de una ciudad..."
+          autocomplete="off"
+        />
+        <button id="searchBtn">Buscar</button>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <p>Cargando datos...</p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+
+      <div id="weatherContainer" class="weather-container hidden">
+        <div class="weather-header">
+          <h2 id="cityName"></h2>
+          <p id="date"></p>
+        </div>
+
+        <div class="weather-main">
+          <div class="temperature">
+            <span id="temp" class="temp-value"></span>
+            <span class="temp-unit">°C</span>
+          </div>
+          <div class="weather-description">
+            <p id="description"></p>
+            <p id="feelsLike"></p>
+          </div>
+        </div>
+
+        <div class="weather-details">
+          <div class="detail-box">
+            <span class="detail-label">Humedad</span>
+            <span id="humidity" class="detail-value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="detail-label">Viento</span>
+            <span id="windSpeed" class="detail-value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="detail-label">Presión</span>
+            <span id="pressure" class="detail-value"></span>
+          </div>
+          <div class="detail-box">
+            <span class="detail-label">Índice UV</span>
+            <span id="uvIndex" class="detail-value"></span>
+          </div>
+        </div>
+
+        <div class="attribution">
+          <a
+            href="https://open-meteo.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Weather data by Open-Meteo.com
+          </a>
+        </div>
+
+        <div id="forecastContainer" class="forecast-container hidden">
+          <div class="forecast-header">
+            <h3>Pronóstico 5 días</h3>
+          </div>
+          <div id="forecastList" class="forecast-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/main.js"></script>
+    <!-- Scripts adicionales para desarrolladores -->
+    <script src="js/ejemplos.js"></script>
+    <script src="js/pruebas.js"></script>
+    <script src="js/pruebas-avanzadas.js"></script>
+    <!-- Para desarrolladores principiantes: -->
+    <!-- - Abre consola (F12) y ejecuta: ejemplo1_simple() -->
+    <!-- - Para pruebas básicas: runAllTests() -->
+    <!-- - Para pruebas avanzadas: runAdvancedTests() -->
+  </body>
+</html>
